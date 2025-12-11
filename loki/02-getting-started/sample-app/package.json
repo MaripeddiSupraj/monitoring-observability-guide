@@ -1,0 +1,12 @@
+{
+  "name": "loki-sample-app",
+  "version": "1.0.0",
+  "description": "Sample application for Loki logging demonstration",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": ["loki", "logging", "observability"],
+  "author": "Monitoring Guide",
+  "license": "MIT"
+}
