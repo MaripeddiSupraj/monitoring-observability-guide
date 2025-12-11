@@ -28,7 +28,7 @@ Master metrics and aggregations:
 
 ---
 
-### **Real World** → [DevOps Scenarios](real-world-scenarios.md) ⭐ **NEW**
+### **Real World** → [DevOps Scenarios](real-world-scenarios.md)
 Production debugging patterns:
 - Incident response
 - Performance troubleshooting
@@ -39,6 +39,24 @@ Production debugging patterns:
 
 **Time:** 45 minutes  
 **Best for:** DevOps engineers, SREs, on-call engineers
+
+---
+
+### **⭐ Production Experience** → [War Stories](production-war-stories.md) 🔥 **NEW**
+Actual production incidents with complete investigations:
+- **Incident #1:** Database timeout storm (midnight outage)
+- **Incident #2:** Silent data corruption (pricing bug)
+- **Incident #3:** The DDoS that wasn't (auto-scaler loop)
+- **Incident #4:** Credential leak (security breach)
+
+Each includes:
+- Complete timeline
+- Step-by-step queries
+- Root cause analysis
+- Resolution and learnings
+
+**Time:** 1 hour  
+**Best for:** Learning from real production incidents, interview prep, on-call training
 
 ---
 
@@ -80,5 +98,6 @@ topk(10, sum by (error_type) (count_over_time({app="api"} | json | level="error"
 ## 🚀 Next Steps
 
 - Try the [hands-on examples](basic-queries.md)
-- Explore [real debugging scenarios](real-world-scenarios.md)
+- Practice [real debugging scenarios](real-world-scenarios.md)
+- Learn from [production incidents](production-war-stories.md)
 - Build your first [Grafana dashboard](../04-grafana-integration/setup.md)
